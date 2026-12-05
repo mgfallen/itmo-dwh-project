@@ -1,0 +1,114 @@
+{
+  "uid": "anchor_tours_pg_live",
+  "title": "Anchor Tours - PostgreSQL Mart (Live)",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "15s",
+  "time": {
+    "from": "2026-09-06T00:00:00.000Z",
+    "to": "2026-12-05T23:59:59.000Z"
+  },
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": {
+          "type": "grafana",
+          "uid": "-- Grafana --"
+        },
+        "enable": true,
+        "hide": false,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "DAG Runs",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Daily Bookings and Revenue (PostgreSQL Mart)",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "pg_dwh_anchor_tours"
+      },
+      "targets": [
+        {
+          "rawSql": "SELECT\n    booking_date::timestamp AS time,\n    SUM(bookings_count)::bigint AS bookings_count,\n    SUM(total_tour_revenue)::numeric(14,2) AS total_tour_revenue\nFROM anchor_tours_mart.daily_booking_stats\nGROUP BY booking_date\nORDER BY booking_date;",
+          "format": "time_series"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "table",
+      "title": "Top Destinations by Revenue (PostgreSQL Mart)",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 0
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "pg_dwh_anchor_tours"
+      },
+      "targets": [
+        {
+          "rawSql": "SELECT\n    destination_country,\n    SUM(bookings_count)::bigint AS bookings_count,\n    SUM(total_tour_revenue)::numeric(14,2) AS total_revenue\nFROM anchor_tours_mart.daily_booking_stats\nGROUP BY destination_country\nORDER BY total_revenue DESC NULLS LAST\nLIMIT 10;",
+          "format": "table"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "table",
+      "title": "Monthly Hotel Occupancy (PostgreSQL Mart)",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 8
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "pg_dwh_anchor_tours"
+      },
+      "targets": [
+        {
+          "rawSql": "SELECT\n    hotel_bk,\n    hotel_name,\n    occupancy_month,\n    booked_nights,\n    avg_stay_nights\nFROM anchor_tours_mart.hotel_occupancy_monthly\nORDER BY occupancy_month DESC, booked_nights DESC;",
+          "format": "table"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Monthly Average Flight Price (PostgreSQL Mart)",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 8
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "pg_dwh_anchor_tours"
+      },
+      "targets": [
+        {
+          "rawSql": "SELECT\n    flight_month::timestamp AS time,\n    avg_flight_price,\n    flights_count\nFROM anchor_tours_mart.flight_price_monthly\nORDER BY flight_month;",
+          "format": "time_series"
+        }
+      ]
+    }
+  ]
+}

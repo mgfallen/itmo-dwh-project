@@ -1,0 +1,487 @@
+loaddate,hotel_bk,hotel_name,address,stars,price_per_night
+2026-09-06,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,236.82
+2026-09-06,HTL-004,City Center Inn #4,"42 Central St, 4",3,188.6
+2026-09-06,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,93.6
+2026-09-06,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,74.38
+2026-09-07,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,202.65
+2026-09-07,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,111.88
+2026-09-07,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,209.93
+2026-09-07,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.79
+2026-09-08,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,236.82
+2026-09-08,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,111.88
+2026-09-08,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,251.87
+2026-09-08,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,216.88
+2026-09-09,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.97
+2026-09-09,HTL-004,City Center Inn #4,"42 Central St, 4",3,184.91
+2026-09-09,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,187.52
+2026-09-09,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-09-10,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,75.66
+2026-09-10,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,93.6
+2026-09-10,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.97
+2026-09-10,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,209.93
+2026-09-11,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,216.88
+2026-09-11,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,88.38
+2026-09-11,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,209.93
+2026-09-11,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,78.71
+2026-09-12,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,223.98
+2026-09-12,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,236.86
+2026-09-12,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,107.81
+2026-09-12,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.36
+2026-09-13,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,142.22
+2026-09-13,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,254.89
+2026-09-13,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,107.81
+2026-09-13,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,88.38
+2026-09-14,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,74.38
+2026-09-14,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,254.89
+2026-09-14,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.36
+2026-09-14,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,223.98
+2026-09-15,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,74.83
+2026-09-15,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,91.07
+2026-09-15,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,262.2
+2026-09-15,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,186.75
+2026-09-16,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.79
+2026-09-16,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,202.65
+2026-09-16,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,236.86
+2026-09-16,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,216.88
+2026-09-17,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,122.8
+2026-09-17,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.36
+2026-09-17,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,74.83
+2026-09-17,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-09-18,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-09-18,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.1
+2026-09-18,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,92.59
+2026-09-18,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,227.32
+2026-09-19,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,232.51
+2026-09-19,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.36
+2026-09-19,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,114.21
+2026-09-19,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,187.52
+2026-09-20,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,179.7
+2026-09-20,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,122.8
+2026-09-20,HTL-004,City Center Inn #4,"42 Central St, 4",3,184.91
+2026-09-20,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,78.71
+2026-09-21,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,94.74
+2026-09-21,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,98.37
+2026-09-21,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.68
+2026-09-21,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,78.06
+2026-09-22,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,78.06
+2026-09-22,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,98.37
+2026-09-22,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,187.52
+2026-09-22,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,223.98
+2026-09-23,HTL-004,City Center Inn #4,"42 Central St, 4",3,184.91
+2026-09-23,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.68
+2026-09-23,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,223.98
+2026-09-23,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,186.75
+2026-09-24,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,251.65
+2026-09-24,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,179.01
+2026-09-24,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-09-24,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,256.69
+2026-09-25,HTL-004,City Center Inn #4,"42 Central St, 4",3,184.91
+2026-09-25,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.68
+2026-09-25,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,122.8
+2026-09-25,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,78.06
+2026-09-26,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-09-26,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,94.74
+2026-09-26,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,256.69
+2026-09-26,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,142.22
+2026-09-27,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,239.86
+2026-09-27,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,100.26
+2026-09-27,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,73.09
+2026-09-27,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,115.19
+2026-09-28,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,115.19
+2026-09-28,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,73.09
+2026-09-28,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,251.87
+2026-09-28,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,256.69
+2026-09-29,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-09-29,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,94.74
+2026-09-29,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-09-29,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,251.87
+2026-09-30,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,116.66
+2026-09-30,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,146.88
+2026-09-30,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,185.44
+2026-09-30,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,197.25
+2026-10-01,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,202.65
+2026-10-01,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,251.65
+2026-10-01,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,197.25
+2026-10-01,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,208.65
+2026-10-02,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,227.32
+2026-10-02,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.1
+2026-10-02,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.68
+2026-10-02,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,78.71
+2026-10-03,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,74.66
+2026-10-03,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-10-03,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,242.72
+2026-10-03,HTL-004,City Center Inn #4,"42 Central St, 4",3,189.59
+2026-10-04,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,94.74
+2026-10-04,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,116.66
+2026-10-04,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,187.52
+2026-10-04,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,251.65
+2026-10-05,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,100.26
+2026-10-05,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,242.72
+2026-10-05,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,197.25
+2026-10-05,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-10-06,HTL-004,City Center Inn #4,"42 Central St, 4",3,175.05
+2026-10-06,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,201.8
+2026-10-06,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,243.69
+2026-10-06,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,243.53
+2026-10-07,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,100.26
+2026-10-07,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,122.8
+2026-10-07,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,243.53
+2026-10-07,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,202.65
+2026-10-08,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.1
+2026-10-08,HTL-004,City Center Inn #4,"42 Central St, 4",3,175.05
+2026-10-08,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,122.8
+2026-10-08,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,94.74
+2026-10-09,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,88.58
+2026-10-09,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,233.7
+2026-10-09,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,184.08
+2026-10-09,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,108.3
+2026-10-10,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,251.87
+2026-10-10,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,243.53
+2026-10-10,HTL-004,City Center Inn #4,"42 Central St, 4",3,175.05
+2026-10-10,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,233.7
+2026-10-11,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,201.8
+2026-10-11,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,74.38
+2026-10-11,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,122.8
+2026-10-11,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,243.53
+2026-10-12,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,198.72
+2026-10-12,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,82.64
+2026-10-12,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-10-12,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,129.43
+2026-10-13,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-10-13,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-10-13,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,108.3
+2026-10-13,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,129.43
+2026-10-14,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-10-14,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,129.43
+2026-10-14,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,202.65
+2026-10-14,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-10-15,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,230.57
+2026-10-15,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,72.36
+2026-10-15,HTL-004,City Center Inn #4,"42 Central St, 4",3,173.85
+2026-10-15,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,88.64
+2026-10-16,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,108.3
+2026-10-16,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,82.64
+2026-10-16,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-10-16,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,202.65
+2026-10-17,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,198.72
+2026-10-17,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,184.08
+2026-10-17,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.68
+2026-10-17,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,243.69
+2026-10-18,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,217.73
+2026-10-18,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,245.37
+2026-10-18,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.78
+2026-10-18,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,83.33
+2026-10-19,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,187.52
+2026-10-19,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,245.37
+2026-10-19,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,233.7
+2026-10-19,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-10-20,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,146.88
+2026-10-20,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-10-20,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,217.73
+2026-10-20,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,184.08
+2026-10-21,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,228.54
+2026-10-21,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,137.68
+2026-10-21,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,233.18
+2026-10-21,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,91.43
+2026-10-22,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,233.7
+2026-10-22,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,184.08
+2026-10-22,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.78
+2026-10-22,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-10-23,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,198.72
+2026-10-23,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-10-23,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.78
+2026-10-23,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-10-24,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.6
+2026-10-24,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,77.36
+2026-10-24,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,260.85
+2026-10-24,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,217.12
+2026-10-25,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,245.37
+2026-10-25,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,260.85
+2026-10-25,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-10-25,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,91.43
+2026-10-26,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-10-26,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,82.64
+2026-10-26,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,83.33
+2026-10-26,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,198.72
+2026-10-27,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,244.8
+2026-10-27,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.07
+2026-10-27,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,195.95
+2026-10-27,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,77.34
+2026-10-28,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,260.85
+2026-10-28,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-10-28,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,244.8
+2026-10-28,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,228.54
+2026-10-29,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,244.8
+2026-10-29,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,184.08
+2026-10-29,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,83.33
+2026-10-29,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,228.54
+2026-10-30,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,119.86
+2026-10-30,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,268.68
+2026-10-30,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,193.63
+2026-10-30,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,76.93
+2026-10-31,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-10-31,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,76.93
+2026-10-31,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-10-31,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,193.63
+2026-11-01,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-11-01,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,76.93
+2026-11-01,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,217.12
+2026-11-01,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,244.8
+2026-11-02,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,186.97
+2026-11-02,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.77
+2026-11-02,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,90.98
+2026-11-02,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,193.15
+2026-11-03,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-11-03,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,137.68
+2026-11-03,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.07
+2026-11-03,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,90.98
+2026-11-04,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,193.15
+2026-11-04,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,77.34
+2026-11-04,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,246.57
+2026-11-04,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,137.68
+2026-11-05,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,215.12
+2026-11-05,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,223.58
+2026-11-05,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,145.8
+2026-11-05,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,265.6
+2026-11-06,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,244.8
+2026-11-06,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,195.95
+2026-11-06,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-11-06,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,86.07
+2026-11-07,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.78
+2026-11-07,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,77.36
+2026-11-07,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,215.12
+2026-11-07,HTL-004,City Center Inn #4,"42 Central St, 4",3,173.85
+2026-11-08,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,272.14
+2026-11-08,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,140.9
+2026-11-08,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,223.81
+2026-11-08,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,82.36
+2026-11-09,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-11-09,HTL-004,City Center Inn #4,"42 Central St, 4",3,173.85
+2026-11-09,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.78
+2026-11-09,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,90.98
+2026-11-10,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.78
+2026-11-10,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,77.36
+2026-11-10,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,215.12
+2026-11-10,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,77.34
+2026-11-11,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,230.13
+2026-11-11,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,157.36
+2026-11-11,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,291.73
+2026-11-11,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,129.85
+2026-11-12,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-11-12,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-11-12,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-11-12,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,230.13
+2026-11-13,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,223.81
+2026-11-13,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-11-13,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,77.36
+2026-11-13,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,157.36
+2026-11-14,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.24
+2026-11-14,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,245.18
+2026-11-14,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,205.81
+2026-11-14,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,123.76
+2026-11-15,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,245.18
+2026-11-15,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.6
+2026-11-15,HTL-004,City Center Inn #4,"42 Central St, 4",3,173.85
+2026-11-15,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,223.81
+2026-11-16,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,77.34
+2026-11-16,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-11-16,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.24
+2026-11-16,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,205.81
+2026-11-17,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,135.17
+2026-11-17,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,231.35
+2026-11-17,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,76.8
+2026-11-17,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,280.63
+2026-11-18,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-11-18,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-11-18,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,82.36
+2026-11-18,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.6
+2026-11-19,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,245.18
+2026-11-19,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,223.24
+2026-11-19,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.17
+2026-11-19,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-11-20,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,150.5
+2026-11-20,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,120.32
+2026-11-20,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,287.17
+2026-11-20,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,208.85
+2026-11-21,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.6
+2026-11-21,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,268.68
+2026-11-21,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.76
+2026-11-21,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,90.98
+2026-11-22,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,90.98
+2026-11-22,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.6
+2026-11-22,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,245.18
+2026-11-22,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,102.25
+2026-11-23,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,93.45
+2026-11-23,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,257.48
+2026-11-23,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,79.19
+2026-11-23,HTL-004,City Center Inn #4,"42 Central St, 4",3,170.66
+2026-11-24,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,93.45
+2026-11-24,HTL-004,City Center Inn #4,"42 Central St, 4",3,170.66
+2026-11-24,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,76.8
+2026-11-24,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,77.36
+2026-11-25,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,77.36
+2026-11-25,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,280.63
+2026-11-25,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,76.93
+2026-11-25,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,79.19
+2026-11-26,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,232.04
+2026-11-26,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,139.34
+2026-11-26,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,83.71
+2026-11-26,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,251.35
+2026-11-27,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-11-27,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,139.34
+2026-11-27,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,215.12
+2026-11-27,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,120.32
+2026-11-28,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,139.34
+2026-11-28,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,252.6
+2026-11-28,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,79.19
+2026-11-28,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,205.81
+2026-11-29,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,229.18
+2026-11-29,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,77.65
+2026-11-29,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,200.26
+2026-11-29,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,245.0
+2026-11-30,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,251.35
+2026-11-30,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,268.68
+2026-11-30,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,215.12
+2026-11-30,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,229.18
+2026-12-01,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,135.17
+2026-12-01,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,83.71
+2026-12-01,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,79.19
+2026-12-01,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,245.18
+2026-12-02,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,87.13
+2026-12-02,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,248.39
+2026-12-02,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,111.42
+2026-12-02,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,95.82
+2026-12-03,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,187.52
+2026-12-03,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,76.8
+2026-12-03,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,120.32
+2026-12-03,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,79.19
+2026-12-04,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,234.25
+2026-12-04,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,287.17
+2026-12-04,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,135.17
+2026-12-04,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,79.19
+2026-11-20,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,222.0
+2026-11-20,HTL-004,City Center Inn #4,"42 Central St, 4",3,204.22
+2026-11-20,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,92.87
+2026-11-21,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,72.19
+2026-11-21,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,196.83
+2026-11-21,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,114.37
+2026-11-22,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,225.44
+2026-11-22,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,208.68
+2026-11-22,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,243.94
+2026-11-23,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,201.2
+2026-11-23,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,197.5
+2026-11-23,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,72.72
+2026-11-24,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,95.13
+2026-11-24,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,89.02
+2026-11-24,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,256.83
+2026-11-25,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,116.37
+2026-11-25,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,82.45
+2026-11-25,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,152.3
+2026-11-26,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,238.27
+2026-11-26,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,208.62
+2026-11-26,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,126.89
+2026-11-27,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,232.16
+2026-11-27,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,129.22
+2026-11-27,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,178.35
+2026-11-28,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,205.27
+2026-11-28,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,235.23
+2026-11-28,HTL-004,City Center Inn #4,"42 Central St, 4",3,174.98
+2026-11-29,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,91.66
+2026-11-29,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,84.5
+2026-11-29,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,217.14
+2026-11-30,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,120.34
+2026-11-30,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,233.57
+2026-11-30,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,213.34
+2026-12-01,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,232.0
+2026-12-01,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,200.7
+2026-12-01,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,206.48
+2026-12-02,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,71.04
+2026-12-02,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,101.26
+2026-12-02,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,78.05
+2026-12-03,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,246.03
+2026-12-03,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,123.3
+2026-12-03,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,93.28
+2026-12-04,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,131.97
+2026-12-04,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,260.65
+2026-12-04,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,194.65
+2026-12-05,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,128.24
+2026-12-05,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,240.11
+2026-12-05,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,106.31
+2026-12-06,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,181.51
+2026-12-06,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,226.3
+2026-12-06,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,219.13
+2026-12-07,HTL-004,City Center Inn #4,"42 Central St, 4",3,216.68
+2026-12-07,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,90.55
+2026-12-07,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,76.92
+2026-12-08,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,198.86
+2026-12-08,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,116.3
+2026-12-08,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,238.04
+2026-12-09,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,231.33
+2026-12-09,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,284.99
+2026-12-09,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,226.7
+2026-12-10,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,210.96
+2026-12-10,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,72.32
+2026-12-10,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,85.1
+2026-12-11,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,80.36
+2026-12-11,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,236.62
+2026-12-11,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,107.35
+2026-12-12,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,88.15
+2026-12-12,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,143.36
+2026-12-12,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,283.92
+2026-12-13,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,176.09
+2026-12-13,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,125.11
+2026-12-13,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,214.33
+2026-12-14,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,111.02
+2026-12-14,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,187.18
+2026-12-14,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,225.36
+2026-12-15,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,248.66
+2026-12-15,HTL-004,City Center Inn #4,"42 Central St, 4",3,178.23
+2026-12-15,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,103.61
+2026-12-16,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,81.74
+2026-12-16,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,195.84
+2026-12-16,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,105.3
+2026-12-17,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,232.6
+2026-12-17,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,247.18
+2026-12-17,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,232.12
+2026-12-18,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,202.59
+2026-12-18,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,191.7
+2026-12-18,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,84.19
+2026-12-19,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,99.97
+2026-12-19,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,87.2
+2026-12-19,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,225.56
+2026-12-20,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,106.6
+2026-12-20,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,81.71
+2026-12-20,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,155.3
+2026-12-21,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,283.77
+2026-12-21,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,194.91
+2026-12-21,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,123.54
+2026-12-22,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,267.04
+2026-12-22,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,107.63
+2026-12-22,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,167.37
+2026-12-23,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,191.98
+2026-12-23,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,256.0
+2026-12-23,HTL-004,City Center Inn #4,"42 Central St, 4",3,187.49
+2026-12-24,HTL-019,Mountain View Lodge #19,"77 Meadow Way, 19",5,92.08
+2026-12-24,HTL-001,Grand Palace Hotel #1,"10 Nevsky Ave, 1",3,71.28
+2026-12-24,HTL-011,Colosseum Boutique Rome #11,"Via Cavour 54, 11",4,193.71
+2026-12-25,HTL-008,Royal Harbor Hotel #8,"33 Harbor Sq, 8",5,109.55
+2026-12-25,HTL-003,Mountain View Lodge #3,"8 Alpine Rd, 3",4,210.29
+2026-12-25,HTL-009,Amber Coast Resort #9,"55 Dune Rd, 9",4,218.37
+2026-12-26,HTL-013,Nile Horizon Hotel #13,"10 Nevsky Ave, 13",4,233.03
+2026-12-26,HTL-023,Green Valley Suites #23,"Via Cavour 54, 23",4,231.71
+2026-12-26,HTL-007,Green Valley Suites #7,"77 Meadow Way, 7",3,195.26
+2026-12-27,HTL-005,Sunset Bay Hotel #5,"101 Beachfront Dr, 5",3,83.81
+2026-12-27,HTL-015,Marina Sands Resort #15,"8 Alpine Rd, 15",5,87.48
+2026-12-27,HTL-022,Old Town Boutique #22,"Patong Beach Rd 21, 22",3,85.53
+2026-12-28,HTL-020,City Center Inn #20,"33 Harbor Sq, 20",4,249.37
+2026-12-28,HTL-002,Seaside Resort #2,"25 Marine Blvd, 2",4,109.13
+2026-12-28,HTL-014,Tokyo Bay Comfort #14,"25 Marine Blvd, 14",4,84.63
+2026-12-29,HTL-025,Amber Coast Resort #25,"10 Nevsky Ave, 25",3,162.56
+2026-12-29,HTL-018,Seaside Resort #18,"15 Heritage Ln, 18",3,249.89
+2026-12-29,HTL-016,Aegean Sunset Suites #16,"42 Central St, 16",4,186.15
+2026-12-30,HTL-012,Bosphorus Breeze #12,"Dolmabahce Cad 19, 12",4,114.54
+2026-12-30,HTL-024,Royal Harbor Hotel #24,"Dolmabahce Cad 19, 24",3,260.92
+2026-12-30,HTL-006,Old Town Boutique #6,"15 Heritage Ln, 6",4,119.21
+2026-12-31,HTL-021,Sunset Bay Hotel #21,"55 Dune Rd, 21",4,166.37
+2026-12-31,HTL-017,Grand Palace Hotel #17,"101 Beachfront Dr, 17",3,227.24
+2026-12-31,HTL-010,Phuket Lagoon Villa #10,"Patong Beach Rd 21, 10",3,257.26

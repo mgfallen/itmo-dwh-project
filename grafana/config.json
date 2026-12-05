@@ -1,0 +1,31 @@
+{
+  "apiVersion": 1,
+  "providers": [
+    {
+      "name": "Anchor Tours PostgreSQL Mart",
+      "orgId": 1,
+      "folder": "Anchor Tours Mart",
+      "folderUid": "anchor_tours_mart_folder",
+      "type": "file",
+      "disableDeletion": false,
+      "updateIntervalSeconds": 15,
+      "allowUiUpdates": true,
+      "options": {
+        "path": "/etc/grafana/provisioning/dashboards/anchor_tours",
+        "foldersFromFilesStructure": true
+      }
+    }
+  ],
+  "dwh_mart_settings": {
+    "pg_host": "postgres",
+    "pg_port": 5432,
+    "pg_db": "dwh_practice",
+    "pg_user": "dwh_user",
+    "mart_schema": "anchor_tours_mart",
+    "datasource_uid": "pg_dwh_anchor_tours",
+    "dashboard_uid": "anchor_tours_pg_live",
+    "refresh_interval": "15s",
+    "default_loaddate": "2026-12-01",
+    "annotations_enabled": true
+  }
+}

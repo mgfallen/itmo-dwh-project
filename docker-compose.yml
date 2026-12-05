@@ -1,0 +1,207 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: dwh_postgres
+    environment:
+      POSTGRES_USER: ${PG_USER:-dwh_user}
+      POSTGRES_PASSWORD: ${PG_PASSWORD:-dwh_pass}
+      POSTGRES_DB: ${PG_DB:-dwh_practice}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d/sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PG_USER:-dwh_user} -d ${PG_DB:-dwh_practice}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mongo:
+    image: mongo:7
+    container_name: dwh_mongo
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:-mongo_user}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:-mongo_pass}
+      MONGO_INITDB_DATABASE: ${MONGO_DB:-dwh_logs_db}
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  migrate:
+    image: postgres:16-alpine
+    container_name: dwh_migrate
+    profiles: ["migrate"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGPASSWORD: ${PG_PASSWORD:-dwh_pass}
+    volumes:
+      - ./sql:/sql:ro
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        for f in \
+          /sql/anchor/01_schema_and_knots.sql \
+          /sql/anchor/02_anchors.sql \
+          /sql/anchor/03_attributes.sql \
+          /sql/anchor/04_ties.sql \
+          /sql/anchor/05_staging.sql \
+          /sql/anchor/06_report.sql \
+          /sql/anchor/07_dashboards.sql \
+          /sql/marts/01_external_source.sql \
+          /sql/marts/02_marketplace_mart.sql
+        do
+          if [ -f "$$f" ]; then
+            echo "Applying $$f..."
+            psql -v ON_ERROR_STOP=1 -h postgres -p "${PG_PORT:-5432}" -U "${PG_USER:-dwh_user}" -d "${PG_DB:-dwh_practice}" -f "$$f"
+          fi
+        done
+        echo "Migrations applied successfully."
+
+  grafana:
+    image: grafana/grafana:11.2.0
+    container_name: dwh_grafana
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GF_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GF_ADMIN_PASSWORD:-admin}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      PG_HOST: postgres
+      PG_PORT: ${PG_PORT:-5432}
+      PG_DB: ${PG_DB:-dwh_practice}
+      PG_USER: ${PG_USER:-dwh_user}
+      PG_PASSWORD: ${PG_PASSWORD:-dwh_pass}
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
+      - ./grafana/provisioning/dashboards:/etc/grafana/provisioning/dashboards:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3000/api/health >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  airflow-init:
+    image: apache/airflow:2.9.3-python3.11
+    container_name: dwh_airflow_init
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR:-LocalExecutor}
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${PG_USER:-dwh_user}:${PG_PASSWORD:-dwh_pass}@postgres:5432/${PG_DB:-dwh_practice}
+      _PIP_ADDITIONAL_REQUIREMENTS: "psycopg2-binary pymongo pandas"
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./sql:/opt/airflow/sql
+      - ./mongo:/opt/airflow/mongo
+      - ./data:/opt/airflow/data
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate
+        airflow users create \
+          --username "${_AIRFLOW_WWW_USER_USERNAME:-airflow}" \
+          --password "${_AIRFLOW_WWW_USER_PASSWORD:-airflow}" \
+          --firstname Admin \
+          --lastname User \
+          --role Admin \
+          --email admin@example.com || true
+
+  airflow-webserver:
+    image: apache/airflow:2.9.3-python3.11
+    container_name: dwh_airflow_webserver
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      grafana:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR:-LocalExecutor}
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${PG_USER:-dwh_user}:${PG_PASSWORD:-dwh_pass}@postgres:5432/${PG_DB:-dwh_practice}
+      PG_HOST: ${PG_HOST:-postgres}
+      PG_PORT: ${PG_PORT:-5432}
+      PG_DB: ${PG_DB:-dwh_practice}
+      PG_USER: ${PG_USER:-dwh_user}
+      PG_PASSWORD: ${PG_PASSWORD:-dwh_pass}
+      MONGO_URI: ${MONGO_URI:-mongodb://mongo_user:mongo_pass@mongo:27017/?authSource=admin}
+      MONGO_DB: ${MONGO_DB:-dwh_logs_db}
+      GRAFANA_URL: http://grafana:3000
+      GF_SECURITY_ADMIN_USER: ${GF_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GF_ADMIN_PASSWORD:-admin}
+      DEFAULT_LOADDATE: ${DEFAULT_LOADDATE:-2026-12-01}
+      _PIP_ADDITIONAL_REQUIREMENTS: "psycopg2-binary pymongo pandas"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./sql:/opt/airflow/sql
+      - ./mongo:/opt/airflow/mongo
+      - ./data:/opt/airflow/data
+    command: webserver
+
+  airflow-scheduler:
+    image: apache/airflow:2.9.3-python3.11
+    container_name: dwh_airflow_scheduler
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      grafana:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR:-LocalExecutor}
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${PG_USER:-dwh_user}:${PG_PASSWORD:-dwh_pass}@postgres:5432/${PG_DB:-dwh_practice}
+      PG_HOST: ${PG_HOST:-postgres}
+      PG_PORT: ${PG_PORT:-5432}
+      PG_DB: ${PG_DB:-dwh_practice}
+      PG_USER: ${PG_USER:-dwh_user}
+      PG_PASSWORD: ${PG_PASSWORD:-dwh_pass}
+      MONGO_URI: ${MONGO_URI:-mongodb://mongo_user:mongo_pass@mongo:27017/?authSource=admin}
+      MONGO_DB: ${MONGO_DB:-dwh_logs_db}
+      GRAFANA_URL: http://grafana:3000
+      GF_SECURITY_ADMIN_USER: ${GF_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GF_ADMIN_PASSWORD:-admin}
+      DEFAULT_LOADDATE: ${DEFAULT_LOADDATE:-2026-12-01}
+      _PIP_ADDITIONAL_REQUIREMENTS: "psycopg2-binary pymongo pandas"
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./sql:/opt/airflow/sql
+      - ./mongo:/opt/airflow/mongo
+      - ./data:/opt/airflow/data
+    command: scheduler
+
+volumes:
+  pg_data:
+  mongo_data:
+  grafana_data:

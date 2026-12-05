@@ -1,0 +1,17 @@
+﻿# Секреты и окружение
+.env
+*.env
+*.pem
+*.key
+
+# Airflow / логи / кэш
+__pycache__/
+*.py[cod]
+*.log
+logs/
+.pytest_cache/
+
+# IDE и ОС
+.idea/
+.vscode/
+Thumbs.db
